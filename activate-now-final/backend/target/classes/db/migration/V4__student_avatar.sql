@@ -1,0 +1,1 @@
+UPDATE students SET avatar_url = '/avatars/student.jpg' WHERE id =1;
