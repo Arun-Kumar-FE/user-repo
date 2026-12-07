@@ -1,0 +1,38 @@
+<div class="screen">
+  @if (loading() && !data()) {
+    <div class="skeleton" aria-busy="true" aria-label="Loading dashboard">
+      <div class="sk-hero"></div>
+      <div class="sk-card"></div>
+      <div class="sk-fee"></div>
+    </div>
+  } @else if (error() && !data()) {
+    <div class="state-error" role="alert">
+      <p>{{ error() }}</p>
+      <button type="button" (click)="load()">Try again</button>
+    </div>
+  } @else if (data(); as d) {
+    <app-profile-header [school]="d.school" [student]="d.student" />
+
+    <main class="content">
+      <app-fee-widget
+        [fee]="d.fee"
+        [activated]="d.activationStatus === 'ACTIVATED'"
+        (activate)="openModal()"
+      />
+    </main>
+
+    @if (modalOpen()) {
+      <app-activation-modal [studentId]="d.student.id" (closed)="onModalClosed($event)" />
+    }
+  }
+
+  @if (toast(); as message) {
+    <div class="toast" role="status">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12.5l4.5 4.5L19 7.5" />
+      </svg>
+      {{ message }}
+    </div>
+  }
+</div>

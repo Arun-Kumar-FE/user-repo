@@ -1,0 +1,95 @@
+:host {
+  display: block;
+}
+
+.screen {
+  position: relative;
+  max-width: var(--screen-max);
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--c-bg);
+  overflow: hidden;
+}
+
+.content {
+  padding: 14px 13px 32px;
+}
+
+.toast {
+  position: fixed;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: 50%;
+  z-index: 20;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--c-success-bg);
+  color: var(--c-success-text);
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.state-error {
+  padding: 64px 24px;
+  text-align: center;
+
+  p {
+    margin: 0 0 16px;
+    color: var(--c-error);
+    font-weight: 600;
+  }
+
+  button {
+    padding: 12px 28px;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: var(--c-dark);
+    color: #fff;
+    font-weight: 700;
+  }
+}
+
+.skeleton {
+  .sk-hero,
+  .sk-card,
+  .sk-fee {
+    background: linear-gradient(90deg, #e9ebf3 25%, #f3f4fa 50%, #e9ebf3 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.4s infinite linear;
+  }
+
+  .sk-hero {
+    height: 149px;
+    border-bottom-left-radius: 44px;
+  }
+
+  .sk-card {
+    height: 89px;
+    margin: -44px 13px 0;
+    border-radius: var(--radius-card);
+    position: relative;
+  }
+
+  .sk-fee {
+    height: 268px;
+    margin: 14px 13px 0;
+    border-radius: var(--radius-card);
+  }
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton .sk-hero,
+  .skeleton .sk-card,
+  .skeleton .sk-fee {
+    animation: none;
+  }
+}

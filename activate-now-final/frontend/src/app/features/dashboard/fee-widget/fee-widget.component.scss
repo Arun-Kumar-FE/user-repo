@@ -1,0 +1,185 @@
+:host {
+  display: block;
+}
+
+// Sizes follow the Figma mobile frame (card 370 x 268). Narrower phones step down below.
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 268px;
+  padding: 26px 22px 29px 29px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--grad-fee);
+  color: #fff;
+}
+
+// Money-bag artwork from the design; the card clips whatever hangs over its edge.
+.deco {
+  position: absolute;
+  right: -4px;
+  bottom: -26px;
+  width: 190px;
+  height: auto;
+  pointer-events: none;
+}
+
+.title {
+  max-width: 290px;
+  margin: 0;
+  font-size: 23.5px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.badge {
+  position: absolute;
+  top: 26px;
+  right: 25px;
+  width: 32px;
+  height: 32px;
+}
+
+.rate {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.rate-value {
+  flex: none;
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.rate-copy {
+  min-width: 0;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.1;
+
+  strong {
+    font-weight: 700;
+  }
+}
+
+.bottom {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.fee {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.fee-label {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.fee-amount {
+  font-size: 31.5px;
+  font-weight: 800;
+  line-height: 1.15;
+  white-space: nowrap; // keep "₹ 3,40,000" on one line
+}
+
+.cta {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 143px;
+  height: 47px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: #fff;
+  color: var(--c-text);
+  font-size: 15.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: transform 0.1s ease, box-shadow 0.15s ease;
+
+  &:hover:not(:disabled) {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.98);
+  }
+
+  &.done {
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--c-success-text);
+    cursor: default;
+  }
+}
+
+.unavailable {
+  min-height: 120px;
+  justify-content: center;
+  text-align: center;
+  font-weight: 600;
+
+  p {
+    margin: 0;
+  }
+}
+
+// Just under the Figma frame width (iPhone 390/393): keep the rate line on two rows.
+@media (max-width: 395px) {
+  .rate-value {
+    font-size: 64px;
+  }
+
+  .rate-copy {
+    font-size: 16.5px;
+  }
+}
+
+// Phones narrower than the Figma frame (e.g. 375px): shrink so the amount and button share a row.
+@media (max-width: 389px) {
+  .card {
+    padding: 24px 18px 26px 22px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .rate-value {
+    font-size: 56px;
+  }
+
+  .rate-copy {
+    font-size: 15px;
+  }
+
+  .fee-label {
+    font-size: 14px;
+  }
+
+  .fee-amount {
+    font-size: 26px;
+  }
+
+  .cta {
+    min-width: 118px;
+    height: 44px;
+    padding: 0 14px;
+    font-size: 15px;
+  }
+}
