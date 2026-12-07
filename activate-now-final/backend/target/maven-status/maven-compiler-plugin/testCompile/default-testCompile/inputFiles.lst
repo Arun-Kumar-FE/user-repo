@@ -1,0 +1,4 @@
+/workspaces/user-repo/activate-now-final/backend/src/test/java/com/activatenow/controller/ActivationControllerTest.java
+/workspaces/user-repo/activate-now-final/backend/src/test/java/com/activatenow/controller/DashboardControllerTest.java
+/workspaces/user-repo/activate-now-final/backend/src/test/java/com/activatenow/dto/ActivationRequestValidationTest.java
+/workspaces/user-repo/activate-now-final/backend/src/test/java/com/activatenow/service/ActivationServiceTest.java

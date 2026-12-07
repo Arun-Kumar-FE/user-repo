@@ -15,12 +15,12 @@
 
 .logo {
   flex: none;
-  width: 44px;
-  height: 44px;
+  width: 47px;
+  height: 47px;
   overflow: hidden;
   border: 3px solid #fff;
   border-radius: 50%;
-  background: #f1f2fa;
+  background: #F4F7FC;
 
   img {
     display: block;
@@ -35,9 +35,9 @@
   align-items: center;
   height: 44px; // same height as the logo so the text is vertically centred on it
   margin: 0;
-  font-size: 17.5px;
-  font-weight: 600;
-  line-height: 1.2;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
 }
 
 .student-card {
@@ -45,7 +45,7 @@
   display: flex;
   align-items: center;
   gap: 14px;
-  min-height: 89px;
+  min-height: 94px;
   margin: -44px 13px 0;
   padding: 8px 14px 8px 8px;
   border-radius: var(--radius-card);
@@ -80,9 +80,9 @@
 
 .name {
   margin: 0;
-  font-size: 18px;
-  font-weight: 500;
-  line-height: 1.25;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 21px;
   color: var(--c-text);
 }
 
@@ -91,6 +91,8 @@
   align-items: center;
   gap: 6px;
   margin: 3px 0 0;
-  font-size: 12.5px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 21px;
   color: var(--c-muted);
 }

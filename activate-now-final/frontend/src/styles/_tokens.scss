@@ -8,16 +8,17 @@
   --c-text: #3b4052;
   --c-muted: #7b8094;
   --c-line: #e1e2ea;
-  --c-dark: #444858;
-  --c-teal: #63dbc3;
+  --c-dark: #444859;
+  --c-teal: #5DDCC3;
+  --c-teal-2: #5FE0C7;
   --c-teal-strong: #3fbfa2;
   --c-success-bg: #e4f7f1;
   --c-success-text: #1b8a6f;
   --c-error: #d93f5a;
   --c-overlay: rgba(0, 0, 0, 0.215);
 
-  --grad-header: linear-gradient(100deg, #fd758e 0%, #fd8b81 50%, #fca274 100%);
-  --grad-fee: linear-gradient(180deg, #c8288e 0%, #9925ad 40%, #6925cd 100%);
+  --grad-header: linear-gradient(90deg, #FF728E 0%, #FFA36E 100%);
+  --grad-fee: linear-gradient(180deg, #cc208e 0%,  #6713d2 100%);
 
   --radius-card: 16px;
   --radius-pill: 999px;

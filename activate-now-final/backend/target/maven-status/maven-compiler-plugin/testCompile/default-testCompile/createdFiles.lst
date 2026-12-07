@@ -1,0 +1,4 @@
+com/activatenow/service/ActivationServiceTest.class
+com/activatenow/controller/ActivationControllerTest.class
+com/activatenow/controller/DashboardControllerTest.class
+com/activatenow/dto/ActivationRequestValidationTest.class

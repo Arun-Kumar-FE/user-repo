@@ -2,7 +2,7 @@ import { AbstractControl, ValidationErrors } from '@angular/forms';
 
 // Keep these identical to the backend (ActivationRequest.java) and AGENTS.md.
 export const PHONE_RE = /^\+91\d{10}$/;
-export const EMAIL_RE = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.com$/;
+export const EMAIL_RE = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.com$/i;
 export const PAN_RE = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
 
 /** The design shows "+91 8329-23039"; spaces and hyphens are display formatting only. */

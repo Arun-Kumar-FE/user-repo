@@ -7,7 +7,8 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  min-height: 268px;
+  min-height: 280px;
+  min-width: 386px;
   padding: 26px 22px 29px 29px;
   overflow: hidden;
   border-radius: var(--radius-card);
@@ -21,24 +22,26 @@
   right: -4px;
   bottom: -26px;
   width: 190px;
-  height: auto;
+  height: 190px;
   pointer-events: none;
+  opacity: 0.7;
 }
 
 .title {
-  max-width: 290px;
+  max-width: 220px;
+  height: 60px;
   margin: 0;
-  font-size: 23.5px;
-  font-weight: 600;
-  line-height: 1.25;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.23;
 }
 
 .badge {
   position: absolute;
   top: 26px;
   right: 25px;
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
 }
 
 .rate {
@@ -50,21 +53,19 @@
 
 .rate-value {
   flex: none;
-  font-size: 70px;
+  font-size: 72px;
   font-weight: 800;
   line-height: 1;
   letter-spacing: -1px;
 }
 
 .rate-copy {
-  min-width: 0;
+  min-width: 205px;
+  height: 40px;
   margin: 0;
   font-size: 18px;
   line-height: 1.1;
-
-  strong {
-    font-weight: 700;
-  }
+  font-weight: 700;
 }
 
 .bottom {
@@ -84,14 +85,14 @@
 }
 
 .fee-label {
-  font-size: 17px;
-  font-weight: 600;
+  font-size: 18px;
+  font-weight: 700;
 }
 
 .fee-amount {
-  font-size: 31.5px;
+  font-size: 33px;
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 123%;
   white-space: nowrap; // keep "₹ 3,40,000" on one line
 }
 
@@ -101,14 +102,14 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-width: 143px;
-  height: 47px;
+  min-width: 150px;
+    height: 50px;
   padding: 0 18px;
   border: 0;
   border-radius: var(--radius-pill);
   background: #fff;
   color: var(--c-text);
-  font-size: 15.5px;
+  font-size: 16px;
   font-weight: 700;
   white-space: nowrap;
   transition: transform 0.1s ease, box-shadow 0.15s ease;
@@ -173,7 +174,7 @@
   }
 
   .fee-amount {
-    font-size: 26px;
+    font-size: 29px;
   }
 
   .cta {
